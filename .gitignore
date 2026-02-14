@@ -1,0 +1,14 @@
+# Ignore the virtual environment
+.conda/
+venv/
+env/
+
+# Ignore large datasets (download them via script instead)
+data/
+
+# Ignore IDE settings
+.vscode/
+
+# Ignore compiled python files
+__pycache__/
+*.pyc
